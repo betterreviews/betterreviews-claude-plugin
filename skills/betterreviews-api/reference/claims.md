@@ -25,7 +25,7 @@ A **claim** is a marketing statement you want your review corpus to support ("ke
 
 ```json
 {
-  "product_id": "shopify-7125386199075",
+  "product_id": "shopify-8012345678901",
   "claim_text": "Keeps coffee hot for 6 hours",
   "topic": "how long drinks stay hot",
   "ask_phrasings": ["How long did your drink stay warm?"],
@@ -49,7 +49,7 @@ A **claim** is a marketing statement you want your review corpus to support ("ke
 {
   "data": {
     "id": 12,
-    "product_id": "7125386199075",
+    "product_id": "8012345678901",
     "product_title": "Insulated Mug",
     "claim_text": "Keeps coffee hot for 6 hours",
     "topic": "how long drinks stay hot",
@@ -201,12 +201,12 @@ Up to 50 reviews per call. Re-linking a review updates its quote/confidence. One
 # 1. Search the corpus for evidence
 curl -s -X POST https://api.betterreviews.app/api/v1/reviews/search \
   -H "X-API-Key: YOUR_API_KEY" -H "Content-Type: application/json" \
-  -d '{"query": "stays hot for hours", "product_id": "7125386199075"}'
+  -d '{"query": "stays hot for hours", "product_id": "8012345678901"}'
 
 # 2. Record the claim and link what you found
 CLAIM=$(curl -s -X POST https://api.betterreviews.app/api/v1/claims \
   -H "X-API-Key: YOUR_API_KEY" -H "Content-Type: application/json" \
-  -d '{"product_id":"7125386199075","claim_text":"Keeps coffee hot for 6 hours","topic":"how long drinks stay hot","source":"claude"}' \
+  -d '{"product_id":"8012345678901","claim_text":"Keeps coffee hot for 6 hours","topic":"how long drinks stay hot","source":"claude"}' \
   | jq -r '.data.id')
 
 curl -s -X POST "https://api.betterreviews.app/api/v1/claims/$CLAIM/reviews" \

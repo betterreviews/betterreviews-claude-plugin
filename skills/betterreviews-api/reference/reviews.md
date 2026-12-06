@@ -85,7 +85,7 @@ Every review object always carries `product_title`, `product_image_url`, `shopif
       "id": 789,
       "external_review_id": "abc-123",
       "platform": "betterreviews",
-      "external_product_id": "7125386199075",
+      "external_product_id": "8012345678901",
       "review_kind": "product",
       "product_title": "Mighty Mug 16oz",
       "product_image_url": "https://cdn.shopify.com/.../mug.jpg",
@@ -319,7 +319,7 @@ curl "https://api.betterreviews.app/api/v1/reviews/products?sort=needs_attention
 {
   "products": [
     {
-      "platform_id": "7125386199075",
+      "platform_id": "8012345678901",
       "title": "Mighty Mug 16oz",
       "image_url": "https://cdn.shopify.com/.../mug.jpg",
       "total_reviews": 23,

@@ -31,7 +31,7 @@ List products, look up by Shopify ID, and view performance metrics.
   "products": [
     {
       "id": 456,
-      "platform_id": "7125386199075",
+      "platform_id": "8012345678901",
       "title": "Organic Cotton Sweater",
       "image_url": "https://cdn.shopify.com/...",
       "optimization_status": "published",
@@ -63,13 +63,13 @@ Converts a Shopify product ID to the internal BetterReviews product ID. Use this
 
 **Example:**
 ```bash
-curl "https://api.betterreviews.app/api/v1/products/lookup/shopify-7125386199075" \
+curl "https://api.betterreviews.app/api/v1/products/lookup/shopify-8012345678901" \
   -H "X-API-Key: YOUR_API_KEY"
 ```
 
 **Response (200):**
 ```json
-{"id": 456, "platform_id": "7125386199075"}
+{"id": 456, "platform_id": "8012345678901"}
 ```
 
 ## Product Status Counts
@@ -99,6 +99,6 @@ Get review metrics for specific products by their external IDs.
 **Request:**
 ```json
 {
-  "product_ids": ["shopify-7125386199075", "shopify-7125386199076"]
+  "product_ids": ["shopify-8012345678901", "shopify-8012345678902"]
 }
 ```

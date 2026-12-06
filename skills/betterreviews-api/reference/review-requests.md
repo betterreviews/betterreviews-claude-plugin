@@ -13,7 +13,7 @@ Creates a review request for a customer and returns a hub URL you can share.
 {
   "email": "customer@example.com",
   "customer_name": "Jane Doe",
-  "product_ids": ["shopify-7125386199075", "shopify-7125386199076"],
+  "product_ids": ["shopify-8012345678901", "shopify-8012345678902"],
   "order_id": "ORD-1234",
   "fulfillment_id": "shopify-F-123",
   "delay_days": 0,
@@ -38,7 +38,7 @@ Creates a review request for a customer and returns a hub URL you can share.
   "request_id": 456,
   "status": "manual",
   "scheduled_at": "2026-03-27T14:00:00Z",
-  "hub_url": "https://api.betterreviews.app/review/hub?token=FUVShQisHmTj..."
+  "hub_url": "https://api.betterreviews.app/review/hub?token=<token>"
 }
 ```
 
@@ -69,7 +69,7 @@ Returns the 50 most recent review requests for your store.
       "order_label": "ORD-1234",
       "customer_name": "Jane Doe",
       "customer_email_masked": "j••@example.com",
-      "product_ids": ["shopify-7125386199075"],
+      "product_ids": ["shopify-8012345678901"],
       "product_titles": ["Example T-Shirt"],
       "products_summary": "Example T-Shirt",
       "product_count": 1,

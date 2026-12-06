@@ -36,7 +36,7 @@ can only create keys with scopes it holds.
 
 A rule matches products by exactly one of:
 
-- `product_id` — a Shopify product id (`"7125386199075"`; a Product GID is accepted);
+- `product_id` — a Shopify product id (`"8012345678901"`; a Product GID is accepted);
 - `tag` — a Shopify product tag, matched trimmed and case-insensitive (stored lowercase, ≤ 64 characters). A tag rule may match 0 products today and cover products tagged later;
 - `product_type` — the Shopify product type, matched trimmed and case-insensitive.
 
@@ -116,7 +116,7 @@ Query: `tag`, `product_type`, `vendor`, `q` (title contains, 2–100 chars),
 `limit` (1–100, default 50), `cursor`. Deleted products are never listed.
 
 ```json
-{"products": [{"product_id": "7125386199075", "title": "Oak vanity", "image_url": "…",
+{"products": [{"product_id": "8012345678901", "title": "Oak vanity", "image_url": "…",
   "product_type": "Vanity", "tags": ["vanity", "sale"], "vendor": "Acme", "active": true,
   "effective": {"source": "tag", "matched": "vanity", "describe": "30 days after shipping"},
   "conflicts": ["sale"]}],
@@ -138,7 +138,7 @@ same calculation the engine runs. Read-only keys may call it.
 ### `PUT /ask-rules/rules` and `DELETE /ask-rules/rules`
 
 ```json
-{"version": 4, "matchers": [{"tag": "vanity"}, {"product_id": "7125386199075"}],
+{"version": 4, "matchers": [{"tag": "vanity"}, {"product_id": "8012345678901"}],
  "knobs": {"after_ship_days": 30}, "dry_run": true}
 ```
 

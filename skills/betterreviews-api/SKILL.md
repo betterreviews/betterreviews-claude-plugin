@@ -158,7 +158,7 @@ curl -X POST https://api.betterreviews.app/api/v1/review-requests/send \
   -d '{
     "email": "customer@example.com",
     "customer_name": "Jane Doe",
-    "product_ids": ["shopify-7125386199075"],
+    "product_ids": ["shopify-8012345678901"],
     "skip_email": true
   }'
 ```
@@ -301,7 +301,7 @@ done
 ### Generate AI product page content for a product
 ```bash
 # Look up product by Shopify ID
-PRODUCT=$(curl -s "https://api.betterreviews.app/api/v1/products/lookup/shopify-7125386199075" \
+PRODUCT=$(curl -s "https://api.betterreviews.app/api/v1/products/lookup/shopify-8012345678901" \
   -H "X-API-Key: YOUR_API_KEY" | jq -r '.id')
 
 # Start optimization (async)
@@ -343,8 +343,8 @@ curl -X POST https://api.betterreviews.app/api/v1/reviews/connect \
 ## Finding Product IDs
 
 Product IDs use the format `shopify-{NUMERIC_ID}`. Find the numeric ID from:
-- Shopify admin URL: `admin.shopify.com/products/7125386199075` → `shopify-7125386199075`
-- Product lookup: `GET /api/v1/products/lookup/shopify-7125386199075`
+- Shopify admin URL: `admin.shopify.com/products/8012345678901` → `shopify-8012345678901`
+- Product lookup: `GET /api/v1/products/lookup/shopify-8012345678901`
 - Product list: `GET /api/v1/products`
 
 ## Async Operations

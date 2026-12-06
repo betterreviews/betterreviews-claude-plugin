@@ -441,7 +441,7 @@ Mass-assignment-narrowed — the controller accepts only the three documented ke
   "recipients": [
     {
       "id": 1234,
-      "email": "s••@msqc.com",
+      "email": "s••@example.com",
       "state": "active",
       "notify_reviews": true,
       "notify_support": false,
@@ -486,8 +486,8 @@ Updates the two boolean flags on a recipient row in lockstep with the legacy `ro
 **Body:**
 ```json
 {
-  "email": "sarah@msqc.com",
-  "added_by": "owner@msqc.com",
+  "email": "sarah@example.com",
+  "added_by": "owner@example.com",
   "notify_reviews": true,
   "notify_support": true
 }
