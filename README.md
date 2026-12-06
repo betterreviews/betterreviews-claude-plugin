@@ -20,7 +20,7 @@ A Shopify store with the BetterReviews app installed. Only the store owner can g
 **Claude Code:**
 
 ```
-/plugin marketplace add <OWNER>/betterreviews-claude-plugin
+/plugin marketplace add betterreviews/betterreviews-claude-plugin
 /plugin install betterreviews@betterreviews
 ```
 

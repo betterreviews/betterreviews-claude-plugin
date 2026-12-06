@@ -9,7 +9,7 @@
     "url": "https://betterreviews.app"
   },
   "homepage": "https://betterreviews.app/docs/api/mcp",
-  "repository": "https://github.com/<OWNER>/betterreviews-claude-plugin",
+  "repository": "https://github.com/betterreviews/betterreviews-claude-plugin",
   "license": "MIT",
   "keywords": [
     "shopify",
