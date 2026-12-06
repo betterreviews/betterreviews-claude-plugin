@@ -1,0 +1,16 @@
+{
+  "name": "betterreviews",
+  "description": "BetterReviews plugins for Claude Code",
+  "owner": {
+    "name": "BetterReviews",
+    "email": "support@betterreviews.app",
+    "url": "https://betterreviews.app"
+  },
+  "plugins": [
+    {
+      "name": "betterreviews",
+      "source": "./",
+      "description": "BetterReviews MCP server (sign in with Shopify) and API skill for managing your store's reviews."
+    }
+  ]
+}
