@@ -2,13 +2,14 @@
   "name": "betterreviews",
   "displayName": "BetterReviews",
   "version": "1.0.0",
-  "description": "Work with your BetterReviews store from Claude: read and moderate reviews, reply, record product claims, request marketing permission and manage AI product page content. Adds the BetterReviews MCP server (sign in with Shopify) and the BetterReviews API skill.",
+  "description": "Read, moderate and reply to your Shopify product reviews from Claude, with the BetterReviews MCP server (sign in with Shopify) and API skill.",
   "author": {
     "name": "BetterReviews",
     "email": "support@betterreviews.app",
     "url": "https://betterreviews.app"
   },
   "homepage": "https://betterreviews.app/docs/api/mcp",
+  "supportUrl": "mailto:support@betterreviews.app",
   "repository": "https://github.com/betterreviews/betterreviews-claude-plugin",
   "license": "MIT",
   "keywords": [
