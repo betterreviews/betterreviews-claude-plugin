@@ -45,7 +45,9 @@ To disconnect, use **Settings → Integrations → Connected apps** in the Bette
 The skill is copied from the BetterReviews monorepo. To refresh it from `origin/main`:
 
 ```
-scripts/sync-skill.sh /path/to/betterreviews
+rm -rf skills/betterreviews-api
+git -C /path/to/betterreviews fetch origin main
+git -C /path/to/betterreviews archive origin/main skills/betterreviews-api | tar -x -C .
 ```
 
 Then review the diff, bump `version` in `.claude-plugin/plugin.json` and `.cursor-plugin/plugin.json`, run `claude plugin validate .`, and commit.

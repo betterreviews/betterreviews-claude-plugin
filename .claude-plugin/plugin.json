@@ -21,6 +21,5 @@
   ],
   "documentationUrl": "https://betterreviews.app/docs/api/mcp",
   "privacyPolicyUrl": "https://betterreviews.app/privacy",
-  "termsOfServiceUrl": "https://betterreviews.app/terms",
-  "icon": "./.claude-plugin/icon.png"
+  "termsOfServiceUrl": "https://betterreviews.app/terms"
 }
